@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: unzip -q BOUNCAMERA.zip
+      - run: unzip -q BOUNCamera.zip
       - run: gradle -p "$(dirname "$(find . -name settings.gradle.kts | head -n 1)")" assembleDebug
       - uses: actions/upload-artifact@v4
         with:
